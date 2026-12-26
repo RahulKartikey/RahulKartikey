@@ -20,13 +20,13 @@
 
 | App | Overview | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **[Jamun](https://github.com/RahulKartikey/Jamun)** | Ultra-minimal native Android video, audio & photo downloader | Dynamic formats (4K–720p) · IG Carousels · Pause/Resume · Clip Trim · yt-dlp + in-app updates | [Download](https://github.com/RahulKartikey/Jamun/releases/latest) |
-| **[Edge Volume](https://github.com/RahulKartikey/EdgeVolume)** | Silky floating edge volume handle & 4-slider panel | ~195 KB · Pure Android Framework · 60/90/120/144Hz · Gesture-safe · in-app updates | [Download](https://github.com/RahulKartikey/EdgeVolume/releases/latest) |
+| **[Jamun](https://github.com/RahulKartikey/Jamun)** | Ultra-minimal native Android video, audio & photo downloader | Dynamic formats (4K–720p) · IG/Reddit/Pinterest Photos · Playlists & Batch · Pause/Resume · yt-dlp + in-app updates | [Download](https://github.com/RahulKartikey/Jamun/releases/latest) |
+| **[Edge Volume](https://github.com/RahulKartikey/EdgeVolume)** | Silky floating edge volume handle & 4-slider panel | ~196 KB · Pure Android Framework · 60/90/120/144Hz · Gesture-safe · in-app updates | [Download](https://github.com/RahulKartikey/EdgeVolume/releases/latest) |
 
 ---
 
 ### Craft Principles
 
 - **Native first** — Pure Android Views & GPU-accelerated custom drawing instead of heavy framework bloat.
-- **Flagship minimal UI** — Crisp typography, auto dark/light palettes, slide-out drawers, subtle async haptics, and zero clutter.
+- **Flagship minimal UI** — Crisp typography, auto dark/light palettes, silky 1:1 slide-out drawers, subtle async haptics, and zero clutter.
 - **Privacy & speed** — On-device execution, zero ads, zero trackers, and seamless in-app GitHub updates.
