@@ -2,7 +2,7 @@
 
 # Rahul Kartikey
 
-**Building ultra-minimal native Android apps & fast web tools.**  
+**Building ultra-minimal native Android apps & fast tools.**  
 <sub>Zero clutter · Zero ads · 120Hz native craft</sub>
 
 <br />
@@ -21,7 +21,7 @@
 | App | Overview | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **[QuickDrop](https://github.com/RahulKartikey/QuickDrop)** | Ultra-minimal native Android video & audio downloader | `4K/2K/1080p` · Share Sheet mini-card · `yt-dlp` + in-app updates | [Download](https://github.com/RahulKartikey/QuickDrop/releases/latest) |
-| **[Edge Volume](https://github.com/RahulKartikey/EdgeVolume)** | Silky floating edge volume handle & 4-slider panel | `~75 KB` · Pure Android Framework · 60/90/120Hz · in-app updates | [Download](https://github.com/RahulKartikey/EdgeVolume/releases/latest) |
+| **[Edge Volume](https://github.com/RahulKartikey/EdgeVolume)** | Silky floating edge volume handle & 4-slider panel | `~85 KB` · Pure Android Framework · 60/90/120Hz · in-app updates | [Download](https://github.com/RahulKartikey/EdgeVolume/releases/latest) |
 
 ---
 
